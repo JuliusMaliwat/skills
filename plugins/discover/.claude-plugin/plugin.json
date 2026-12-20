@@ -1,0 +1,18 @@
+{
+  "name": "discover",
+  "version": "1.0.0",
+  "description": "A daily digest of things to know or to try, picked from your sources for what you work on, and what to do with each: go deeper on an item, more or less of a topic, by email every morning.",
+  "author": {
+    "name": "Julius Maliwat",
+    "url": "https://github.com/JuliusMaliwat"
+  },
+  "repository": "https://github.com/JuliusMaliwat/skills",
+  "license": "MIT",
+  "keywords": [
+    "digest",
+    "discovery",
+    "reading",
+    "newsletter",
+    "productivity"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "juliusmaliwat",
+  "description": "Julius Maliwat's agent skills, one plugin per skill.",
+  "owner": {
+    "name": "Julius Maliwat",
+    "url": "https://github.com/JuliusMaliwat"
+  },
+  "plugins": [
+    {
+      "name": "discover",
+      "description": "A daily digest of things to know or to try, picked from your sources for what you work on, and what to do with each.",
+      "source": "./plugins/discover",
+      "category": "productivity"
+    }
+  ]
+}
