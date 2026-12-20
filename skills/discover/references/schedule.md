@@ -5,7 +5,7 @@ What it needs: the workspace in a GitHub repo, a Claude plan with scheduled task
 Check each with the user, in this order, and stop at the first that is missing.
 
 1. **GitHub.** The workspace is a git repo with a GitHub remote. Not yet: offer to create a private one (`gh repo create <name> --private --source . --push`).
-2. **The plugin in the cloud.** A cloud session loads only the plugins of the user's claude.ai account, never those declared in the repo. The user opens claude.ai/customize/plugins, adds the marketplace `JuliusMaliwat/skills` and turns on `discover`. Only they can do it: wait for their "done".
+2. **The plugin in the cloud.** A cloud session loads only the plugins of the user's claude.ai account, never those declared in the repo. The user opens claude.ai/customize/plugins, adds the marketplace `JuliusMaliwat/skills` and turns on `juliusmaliwat-skills`. Only they can do it: wait for their "done".
 3. **The task.** Create it with Claude Code's `/schedule`, or at claude.ai/code: this repo only, the Gmail connector only, every morning at a time the user picks, with this prompt:
 
    > Use the discover skill for the scheduled run. Recipient: <address>. Time zone: <zone>. If today's digest is already in digests/ and its email was sent, stop.

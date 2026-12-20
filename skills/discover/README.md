@@ -7,7 +7,7 @@ Each item says why it is there, what it would change for you, and the first step
 
 ```bash
 claude plugin marketplace add JuliusMaliwat/skills
-claude plugin install discover@juliusmaliwat
+claude plugin install juliusmaliwat-skills@juliusmaliwat
 ```
 
 Then open Claude Code in an empty folder and type `/discover`.
@@ -25,4 +25,4 @@ Your folder holds everything about you; the plugin holds only the method, so an 
 
 ## Development
 
-Tests: `python -m unittest discover -s tests` from this folder.
+Tests: `python -m unittest discover -s tests/discover` from the repo root.

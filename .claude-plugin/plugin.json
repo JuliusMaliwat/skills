@@ -1,0 +1,17 @@
+{
+  "name": "juliusmaliwat-skills",
+  "version": "1.0.0",
+  "description": "Julius Maliwat's agent skills: discover, a daily digest of things to know or to try, picked from your sources for what you work on.",
+  "author": {
+    "name": "Julius Maliwat",
+    "url": "https://github.com/JuliusMaliwat"
+  },
+  "repository": "https://github.com/JuliusMaliwat/skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "digest",
+    "discovery",
+    "productivity"
+  ]
+}
