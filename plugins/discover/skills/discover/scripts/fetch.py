@@ -1,6 +1,6 @@
-"""Reads the sources listed in the workspace's sources.md and writes candidates.json there.
+"""Reads the sources listed in the workspace's SOURCES.md and writes candidates.json there.
 
-Run it from the workspace. Feeds, subreddits and aggregators are read here; pages and newsletters in sources.md are read by
+Run it from the workspace. Feeds, subreddits and aggregators are read here; pages and newsletters in SOURCES.md are read by
 the agent (RUN.md). Standard library only, so a cloud run needs no install. A source that fails is recorded in "errors" and
 the others go on; the run exits 1 only when every source failed. `--seen <url> ...` appends canonical URLs to state/seen.txt.
 """
@@ -184,7 +184,7 @@ AGGREGATORS = ("Hacker News", "hotskills.dev", "skills.sh", "Claude Code changel
 
 
 def parse_sources(md):
-    """{section: [lines]} from sources.md: '## Feeds' with '- <name>: <url>', '## Subreddits' with '- <name>', '## Aggregators'."""
+    """{section: [lines]} from SOURCES.md: '## Feeds' with '- <name>: <url>', '## Subreddits' with '- <name>', '## Aggregators'."""
     out, section = {}, None
     for line in md.splitlines():
         if line.startswith("## "):
@@ -236,9 +236,9 @@ def main(argv=None):
         with seen_file.open("a", encoding="utf-8") as f:
             f.writelines(canonical(u) + "\n" for u in args.seen)
         return 0
-    if not (root / "sources.md").exists():
-        sys.exit("sources.md not found: run this from the discover workspace")
-    listed = parse_sources((root / "sources.md").read_text(encoding="utf-8"))
+    if not (root / "SOURCES.md").exists():
+        sys.exit("SOURCES.md not found: run this from the discover workspace")
+    listed = parse_sources((root / "SOURCES.md").read_text(encoding="utf-8"))
     seen = {canonical(l) for l in seen_file.read_text(encoding="utf-8").splitlines() if l.strip()} if seen_file.exists() else set()
     now = datetime.now(timezone.utc)
     found, errors = [], {}

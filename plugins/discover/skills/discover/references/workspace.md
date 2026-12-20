@@ -5,19 +5,19 @@ One folder per user, ideally its own git repo: a scheduled task in the cloud see
 | Path | What it holds | Written by |
 |---|---|---|
 | `AGENTS.md` | Optional: what this user wants differently from the skill's defaults | the user |
-| `profile.md` | Who the user is for the digest: what they work on, learn, write, and what they already have | the skill, "Refresh the profile" |
-| `topics.md` | What goes in the digest and how much, the language, what stays out | the skill, when the user asks |
-| `sources.md` | Where the leads come from | the skill, when the user asks |
+| `PROFILE.md` | Who the user is for the digest: what they work on, learn, write, and what they already have | the skill, "Refresh the profile" |
+| `TOPICS.md` | What goes in the digest and how much, the language, what stays out | the skill, when the user asks |
+| `SOURCES.md` | Where the leads come from | the skill, when the user asks |
 | `digests/YYYY-MM-DD.md` | The digest of a day, numbered items, the same text as the email | the run |
 | `state/seen.txt` | Canonical URLs already proposed, one per line, never proposed again | the run |
 | `state/picks.md` | The user's picks and their outlet, one dated line each | the skill |
 | `state/preferences.md` | The user's explicit requests ("less about X"), one dated line each | the skill |
 | `candidates.json` | What `fetch.py` found today; gitignored | `fetch.py` |
 
-Each file has one writer, so a session and the scheduled run never conflict: the run never edits `profile.md`, `topics.md`, `sources.md`, `state/picks.md` or `state/preferences.md`.
+Each file has one writer, so a session and the scheduled run never conflict: the run never edits `PROFILE.md`, `TOPICS.md`, `SOURCES.md`, `state/picks.md` or `state/preferences.md`.
 State is plain text the user can read and correct by hand: no scores, no models.
 
-## `topics.md`
+## `TOPICS.md`
 
 ```markdown
 # Topics
@@ -38,7 +38,7 @@ Every digest has one item outside the bubble: a topic or a source the user never
 <what never enters>
 ```
 
-## `sources.md`
+## `SOURCES.md`
 
 `fetch.py` reads `Aggregators`, `Feeds` and `Subreddits`; the run reads `Pages` and `Newsletters` itself.
 Text in parentheses after an entry is a note for people.

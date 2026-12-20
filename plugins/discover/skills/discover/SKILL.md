@@ -13,10 +13,10 @@ The plugin's scripts are `${CLAUDE_SKILL_DIR}/scripts/fetch.py` and `${CLAUDE_SK
 
 ## First, the workspace
 
-1. Find it: the folder with `topics.md`, either the current one or the one the session's instructions point to for discover.
+1. Find it: the folder with `TOPICS.md`, either the current one or the one the session's instructions point to for discover.
    None, and the current folder is empty: it becomes the workspace. None, and the current folder holds something else: propose a new folder of its own (the daily commits would clutter a project) and ask where.
 2. Read its `AGENTS.md` first, if it has one: what it says about this user wins over the defaults here.
-3. No `topics.md` yet: run [references/setup.md](references/setup.md) before anything else.
+3. No `TOPICS.md` yet: run [references/setup.md](references/setup.md) before anything else.
 4. A git workspace: `git pull` before reading, commit and push after writing.
 
 ## Today's digest
@@ -30,7 +30,7 @@ Else follow [RUN.md](RUN.md) with the chat as the outlet: skip the email, show t
 
 1. Find the item in `digests/<date>.md`, today's unless the user names another day. No file: say so and stop.
 2. Open the original: read the whole post, the README and the code of a repo, the transcript of a video. Reddit often blocks: read the post through Arctic Shift as [RUN.md](RUN.md) says, and its comments at `https://arctic-shift.photon-reddit.com/api/comments/search?link_id=<id>&limit=50`.
-3. Read what the user already has on it: `profile.md`, and whatever the session already knows about them.
+3. Read what the user already has on it: `PROFILE.md`, and whatever the session already knows about them.
 4. Answer in the shape below and wait for the user's ok.
 5. Do the approved outlet.
 6. Log the pick in `state/picks.md`, in the format at its top. Undecided is an outcome too: log it, and rewrite the line when the user decides.
@@ -71,7 +71,7 @@ Bad: "- less Obsidian" when the user said "enough Obsidian plugins, themes are f
 Good: their sentence, whole.
 
 Confirm in one line: what changes, from the next digest.
-A new source, or one to drop, goes in `sources.md` instead.
+A new source, or one to drop, goes in `SOURCES.md` instead.
 
 ## Reread a digest
 

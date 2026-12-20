@@ -152,7 +152,7 @@ class Sources(unittest.TestCase):
 
     def test_main_writes_candidates_and_seen(self):
         with tempfile.TemporaryDirectory() as d, mock.patch("fetch.Path.cwd", return_value=Path(d)):
-            (Path(d) / "sources.md").write_text("## Feeds\n- A: https://example.com/feed\n", encoding="utf-8")
+            (Path(d) / "SOURCES.md").write_text("## Feeds\n- A: https://example.com/feed\n", encoding="utf-8")
             with mock.patch("fetch.get", return_value=RSS), mock.patch("fetch.WINDOW", fetch.timedelta(days=36500)), redirect_stdout(StringIO()):
                 self.assertEqual(fetch.main([]), 0)
             out = json.loads((Path(d) / "candidates.json").read_text(encoding="utf-8"))
